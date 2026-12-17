@@ -1,0 +1,1 @@
+{"name": "cyl", "parameters": {"r": 5, "h": 2, "axis": "y"}} | cut(cyl(5, 8), at=[(-10, 0, 0), (10, 0, 0)])

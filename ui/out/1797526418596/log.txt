@@ -1,0 +1,1 @@
+ERR: line 1: unexpected character '{'

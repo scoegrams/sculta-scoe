@@ -1,0 +1,8 @@
+OK [20.08ms] parts=3
+- base: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=4.010 bbox=[-1.60,-1.60,-0.25]..[1.60,1.60,0.25] size=[3.20,3.20,0.50]
+  tags: bottom(1) side(48) top(1)
+- body: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.600 bbox=[-1.00,-1.00,0.50]..[1.00,1.00,2.90] size=[2.00,2.00,2.40]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- head: V=266 F=288 WT=ok NM=0 B=0 g=0 vol=4.071 bbox=[-1.00,-1.00,2.90]..[1.00,1.00,4.90] size=[2.00,2.00,2.00]
+  tags: surface(288)
+diff: +base (vol=4.010); +body (vol=9.600); +head (vol=4.071)

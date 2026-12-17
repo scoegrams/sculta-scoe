@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Medallion",
+    "note": "Round coin with a raised rim and your initial. Change the radius, thickness or letter.",
+    "code": "r = 3\nthick = 0.4\ncoin = cyl(r, thick, segs=64)\n  | mat(\"gold\", color=(0.9, 0.72, 0.25), metallic=1.0, roughness=0.3)\n  | add(pipe(r, r - 0.4, 0.2, segs=64), at=(0, 0, 0.3))\n  | add(text3d(\"S\", height=1.8, depth=0.15), at=(0, 0, 0.2))\n"
+  },
+  {
+    "name": "Keychain Tag",
+    "note": "Rounded tag with a hole and a name. Swap the text and the size.",
+    "code": "tag = box(5, 2.2, 0.4)\n  | mat(\"enamel\", color=(0.85, 0.2, 0.3), metallic=0.1, roughness=0.4)\n  | bevel(vertical, 0.5, segs=4)\n  | cut(cyl(0.3, 1), at=(-2, 0, 0))\n  | add(text3d(\"SHINDDO\", height=0.55, depth=0.12), at=(0.6, 0, 0.2))\n"
+  },
+  {
+    "name": "Vase",
+    "note": "A spun profile. Edit the (radius, height) points to reshape the silhouette.",
+    "code": "vase = revolve([(0, 0), (1.2, 0), (1.7, 1.4), (1.0, 3.0), (0.7, 3.8), (1.0, 4.4), (0, 4.4)], segs=48)\n  | mat(\"clay\", color=(0.75, 0.45, 0.3), metallic=0.0, roughness=0.7)\n  | smooth(35)\n"
+  },
+  {
+    "name": "Ring",
+    "note": "A torus. Big radius, then tube radius.",
+    "code": "ring = torus(2, 0.5, segs=48)\n  | mat(\"silver\", color=(0.8, 0.82, 0.88), metallic=1.0, roughness=0.2)\n"
+  },
+  {
+    "name": "Low-poly Gem",
+    "note": "Faceted ball. Fewer segments means chunkier facets.",
+    "code": "gem = sphere(1.5, segs=8, rings=5)\n  | mat(\"crystal\", color=(0.3, 0.8, 0.9), metallic=0.1, roughness=0.15)\n  | flat()\n"
+  },
+  {
+    "name": "Totem",
+    "note": "Stacked named parts, each its own object. Great for characters and props.",
+    "code": "base = cyl(1.6, 0.5, segs=48) | mat(\"stone\", color=(0.5, 0.5, 0.55), metallic=0.0, roughness=0.9)\nbody = box(2, 2, 2.4, z0=0.5) | mat(\"red\", color=(0.8, 0.15, 0.2), metallic=0.0, roughness=0.5)\nhead = sphere(1.0, segs=24) | move(0, 0, 3.9) | mat(\"cream\", color=(0.95, 0.88, 0.7), metallic=0.0, roughness=0.6)\n"
+  },
+  {
+    "name": "Gear Pair",
+    "note": "Two meshing gears. Change the tooth counts and module.",
+    "code": "m = 1.0\ngear1 = gear(16, module=m, h=1.0, bore=0.5) | mat(\"brass\", color=(0.8, 0.6, 0.25), metallic=0.9, roughness=0.3)\ngear2 = gear(24, module=m, h=1.0, bore=0.5) | move(m * (16 + 24) / 2, 0, 0) | rot(0, 0, 180 / 24) | mat(\"steel\", color=(0.6, 0.65, 0.75), metallic=0.9, roughness=0.3)\n"
+  },
+  {
+    "name": "Name Sign",
+    "note": "Raised letters on a plate. Type any text.",
+    "code": "plate = box(9, 2.4, 0.3)\n  | mat(\"slate\", color=(0.15, 0.16, 0.2), metallic=0.0, roughness=0.8)\n  | bevel(vertical, 0.3, segs=3)\n  | add(text3d(\"SHINDDO\", height=1.2, depth=0.25), at=(0, 0, 0.15))\n"
+  }
+]

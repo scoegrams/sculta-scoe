@@ -1,0 +1,5 @@
+units("in")
+shelf = extrude2d([(0, 0), (2, 0), (2, 4), (0, 4)], z0=0, holes=[], z1=6, at=[(0, 0, 0), (4, 0, 0)], closed=true)
+  | mat("metal", color=(0.8, 0.6, 0.25), metallic=0.9, roughness=0.3)
+  | add(cut(box(2, 1, 0.1), at=[(1, -0.5, 0)]))
+  | add(cut(box(2, 1, 0.1), at=[(-1, -0.5, 0)]))

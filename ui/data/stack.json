@@ -1,0 +1,10 @@
+{
+  "prompts": [],
+  "scripts": [
+    {
+      "title": "flange = box(4, 2, 0.4)",
+      "code": "flange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\n",
+      "at": 1797525193782
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+OK [65.58ms] parts=1
+- tag: V=734 F=1468 WT=ok NM=0 B=0 g=1 vol=4.274 bbox=[-2.50,-1.10,-0.20]..[2.50,1.10,0.32] size=[5.00,2.20,0.52]
+  tags: back(156) bevel(623) bottom(52) front(157) left(156) right(156) side(105) text(781)
+diff: +tag (vol=4.274)

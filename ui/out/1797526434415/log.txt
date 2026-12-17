@@ -1,0 +1,1 @@
+ERR: line 4: | cut(): missing operand

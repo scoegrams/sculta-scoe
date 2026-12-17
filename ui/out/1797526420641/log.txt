@@ -1,0 +1,4 @@
+OK [54.25ms] parts=1 unit=in
+- plate: V=806 F=1384 WT=ok NM=0 B=0 g=2 vol=1.876 bbox=[-0.90,-1.58,-2.00]..[0.90,0.12,2.00] size=[1.80,1.71,4.00]
+  tags: back(116) bevel(214) bottom(130) cap_end(10) front(116) left(116) right(116) side(314)
+diff: +plate (vol=1.876)

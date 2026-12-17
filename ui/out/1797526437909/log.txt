@@ -1,0 +1,4 @@
+OK [49.77ms] parts=1 unit=in
+- hook: V=520 F=912 WT=ok NM=0 B=0 g=0 vol=0.991 bbox=[-0.90,-1.58,-1.13]..[0.90,0.12,1.13] size=[1.80,1.71,2.26]
+  tags: back(62) bevel(128) bottom(82) cap_end(10) cap_start(22) front(62) left(62) right(62)
+diff: +hook (vol=0.991)

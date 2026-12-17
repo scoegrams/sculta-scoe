@@ -1,0 +1,4 @@
+units("in")
+coat_hook_material = mat("coat_hook_material", color=(0.5, 0.5, 0.5), metallic=0.2, roughness=0.8)
+hook = cyl(102, 76, segs=32) | coat_hook_material
+base_plate = text3d("CLAUDE", height=19, depth=19) | mat("base_plate_material", color=(0.5, 0.5, 0.5), metallic=0.2, roughness=0.8)

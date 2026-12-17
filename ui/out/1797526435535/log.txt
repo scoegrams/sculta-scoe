@@ -1,0 +1,4 @@
+OK [12.39ms] parts=1 unit=mm
+- result: V=64 F=34 WT=ok NM=0 B=0 g=0 vol=624.289 bbox=[-5.00,-5.00,-4.00]..[5.00,5.00,4.00] size=[10.00,10.00,8.00]
+  tags: bottom(1) side(32) top(1)
+diff: +result (vol=624.289)
